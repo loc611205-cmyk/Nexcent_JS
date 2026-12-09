@@ -50,9 +50,9 @@ export default function Header() {
         </nav>
 
         <div className="action-group">
-          <a href="#" className="logo-link">
+          <Link href="/login" className="logo-link">
             Login
-          </a>
+          </Link>
 
           <a href="#" className="signup-btn">
             Signup
