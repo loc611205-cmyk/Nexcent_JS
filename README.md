@@ -57,9 +57,9 @@ npm install
 npm run dev
 ```
 
-The local frontend config is `.env.local` with `NEXT_PUBLIC_API_URL=http://127.0.0.1:8000`. Use `.env.example` as the template; never commit credentials or tokens.
+Set `API_URL=http://127.0.0.1:8000` in `.env.local`; use `.env.example` as the template. Never commit credentials or tokens.
 
-The homepage loads `GET /api/subject` from Laravel. Create a local account with the existing registration endpoint before trying login; replace the placeholders with credentials you choose:
+The `/login` page submits credentials through a Next.js Server Action, which calls Laravel's `POST /api/login` and `GET /api/me` endpoints. The access token is stored in an HttpOnly cookie and is not exposed to browser JavaScript. Create a local account with the existing registration endpoint before trying login; replace the placeholders with credentials you choose:
 
 ```powershell
 curl.exe -X POST http://127.0.0.1:8000/api/register -H "Accept: application/json" -H "Content-Type: application/json" -d '{"name":"Local Demo","email":"YOUR_EMAIL","password":"YOUR_PASSWORD","password_confirmation":"YOUR_PASSWORD"}'
