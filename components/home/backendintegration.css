@@ -1,0 +1,125 @@
+.backend-integration {
+  padding: 64px 10%;
+  background: #f5f7fa;
+  color: #4d4d4d;
+}
+
+.backend-integration--login-only {
+  min-height: 100vh;
+  padding: 8px 9%;
+}
+
+.backend-integration--login-only .backend-integration__content {
+  grid-template-columns: minmax(0, 390px);
+  margin: 0;
+}
+
+.backend-integration__header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.backend-integration__header h2 {
+  margin-bottom: 8px;
+  font-size: 36px;
+  line-height: 44px;
+}
+
+.backend-integration__header p,
+.backend-integration__subjects > p {
+  color: #717171;
+}
+
+.backend-integration__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.7fr);
+  gap: 48px;
+  max-width: 1104px;
+  margin: 0 auto;
+}
+
+.backend-integration__content h3 {
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.backend-integration__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.backend-integration__card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(171, 190, 209, 0.2);
+}
+
+.backend-integration__card span {
+  color: #717171;
+  font-size: 14px;
+}
+
+.backend-integration__login form {
+  display: grid;
+  gap: 10px;
+}
+
+.backend-integration__login input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5d9dd;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.backend-integration__login button {
+  margin-top: 8px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: #4caf4f;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.backend-integration__login button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.backend-integration__error,
+.backend-integration__success {
+  margin-top: 12px;
+}
+
+.backend-integration__error {
+  color: #b42318;
+}
+
+.backend-integration__success {
+  color: #287d2d;
+}
+
+@media (max-width: 700px) {
+  .backend-integration {
+    padding: 48px 24px;
+  }
+
+  .backend-integration__header h2 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .backend-integration__content {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
